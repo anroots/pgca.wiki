@@ -1,3 +1,3 @@
-The configuration file for PGCA is `pgca.yml`. The file should be located either in your project root or in a directory called `config`.
+The configuration file for PGCA is `pgca.yml`. The file should be located either in your project root or in a directory called `config` (when including the analyzer with Composer for the current project).
 
-It is recommended that you copy the configuration file that is shipped with the project into your project root and then edit it according to your needs.
+It is recommended that you copy the configuration file that [is shipped with the project](https://github.com/anroots/pgca/blob/master/config/pgca.yml) into your project root and then edit it according to your needs.
