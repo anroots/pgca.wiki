@@ -1,3 +1,3 @@
+* [Introduction](https://github.com/anroots/pgca/wiki/Home)
 * [[Configuration]]
-* [[Introduction]]
 * [[Rules]]
