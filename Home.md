@@ -1,1 +1,1 @@
-Welcome to the pgca wiki!
+PGCA (PHP Git Commit Analyzer) is a command-line tool for analyzing the commits in a Git repository and reporting a list of violations to a defined committing standard.
