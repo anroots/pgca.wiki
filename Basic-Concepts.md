@@ -67,6 +67,52 @@ athena PhpstormProjects/pgca ‹master› » bin/pgca analyze --report-composer=
 
 A Serializer takes the output of a Report Composer and transforms it into a string.
 
+### Available Serializers
+
+#### Json
+
+```json
+athena PhpstormProjects/pgca ‹master› » bin/pgca analyze --report-serializer=json   
+{
+    "violations": [
+        {
+            "shortHash": "2dda109",
+            "authorName": "Ando Roots",
+            "truncatedCommitMessage": "Add a note to the RE...",
+            "violationMessage": "The Summary line should be 50 or less characters"
+        }
+    ],
+    "created": "2015-04-27 20:16:53"
+}   
+```
+#### Html
+
+This serializer is still a work in progress.
+
+#### Console
+
+The serializer formats the report as a console table.
+
+```
+athena PhpstormProjects/pgca ‹master› » bin/pgca analyze --report-serializer=console
+PGCA report, generated on 2015-04-27 20:15:55
++---------+------------+-------------------------+--------------------------------------------------+
+| Commit  | Author     | Commit Message          | Explanation                                      |
++---------+------------+-------------------------+--------------------------------------------------+
+| 2dda109 | Ando Roots | Add a note to the RE... | The Summary line should be 50 or less characters |
++---------+------------+-------------------------+--------------------------------------------------+
+```
+
 ## Printer
 
 A Printer takes the output of a Serializer and outputs it somewhere, be it a console, a file, a database or an external API endpoint.
+
+### Available printers
+
+#### Console
+
+Prints the output into the console.
+
+#### File
+
+Prints the output into a file in the filesystem.
